@@ -1,0 +1,23 @@
+[project]
+name = "image-enhance"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "anyio",
+    "sniffio",
+    "annotated-types",
+    "opencv-python",
+    "numpy",
+    "fastapi",
+    "click",
+    "h11",
+    "starlette",
+    "annotated-doc",
+    "pydantic",
+    "pydantic-core",
+    "typing-extensions",
+    "typing-inspection",
+    "uvicorn[standard]",
+    "python-multipart",
+]
